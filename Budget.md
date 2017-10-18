@@ -1,5 +1,6 @@
 # 購入予定
 http://aki.prioris.jp/list/46006a11-197a-44a9-a00a-d6c444134991/
+
 |品目|個数|単価[円]|備考|
 |:---:|---:|---:|:---|
 |[加速度センサ](http://akizukidenshi.com/catalog/g/gK-06791/)|1|600|I2C,SPI対応、3.3V|
